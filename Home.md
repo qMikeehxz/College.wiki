@@ -1,6 +1,6 @@
 ### 💻😎 - Projects/Exercises
 
-- **Programação Web - PAW**
+ **Programação Web - PAW**
   
 - **Noções de Gestão - NG**
   
