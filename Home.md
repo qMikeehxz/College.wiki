@@ -2,31 +2,31 @@
 
  **Programação Web - PAW**
   
-- **Noções de Gestão - NG**
+ **Noções de Gestão - NG**
   
-- **Redes de Computadores - RC**
+ **Redes de Computadores - RC**
   
-- **Inteligência Artificial - IA**
+ **Inteligência Artificial - IA**
 
-- **Processamento Estruturado de Informação - PEI**
+ **Processamento Estruturado de Informação - PEI**
 
-- **Paradigmas de Programação - PP**
+ **Paradigmas de Programação - PP**
 
-- **Estruturas de Dados - ED**
+ **Estruturas de Dados - ED**
 
-- **Matemática Computacional II - MCII**
+ **Matemática Computacional II - MCII**
 
-- **Matemática Discreta - MD**
+ **Matemática Discreta - MD**
 
-- **Análise Algorítmica - AAO**
+ **Análise Algorítmica - AAO**
 
-- **Sistemas de Informação - SI**
+ **Sistemas de Informação - SI**
 
-- **Sistemas Distribuidos- SD**
+ **Sistemas Distribuidos- SD**
 
-- **Administração de Sistemas Informáticos - ASI**
+ **Administração de Sistemas Informáticos - ASI**
 
-- **More...**
+ **More...**
 
 
 
