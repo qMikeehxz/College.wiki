@@ -1,4 +1,4 @@
-### 💻😎 - Projects
+### 💻😎 - Projects/Exercises
 
 - **Programação Web - PAW**
   
@@ -25,6 +25,9 @@
 - **Sistemas Distribuidos- SD**
 
 - **Administração de Sistemas Informáticos - ASI**
+
+- **More...**
+
 
 
 
